@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ramzy Djaballi | Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="logo" href="#accueil" aria-label="Ramzy Djaballi, accueil">RD<span>.</span></a>
+        <input type="checkbox" id="menu">
+    <label for="menu" class="menu-bouton" aria-label="Menu">☰</label>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#a-propos">À propos</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <div>
+                <p class="bonjour">Bonjour, je suis</p>
+                <h1>Ramzy<br>Djaballi<span>.</span></h1>
+                <p class="titre">Étudiant en programmation informatique</p>
+                <p>Collège La Cité · Ottawa</p>
+                <a class="bouton" href="#projets">Voir mes projets &nbsp;↗</a>
+            </div>
+            <img src="assets/ramzy.webp" alt="Portrait de Ramzy Djaballi">
+        </section>
+
+        <section id="a-propos">
+            <h2>À propos<span>.</span></h2>
+            <div>
+                <p>Je suis étudiant en programmation informatique au Collège La Cité à Ottawa. Je m’intéresse au développement web et aux applications mobiles. J’aime apprendre de nouvelles technologies et mettre mes connaissances en pratique à travers des projets concrets.</p>
+                <p>Mon objectif est de développer mes compétences et d’acquérir de l’expérience dans le domaine de l’informatique.</p>
+            </div>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences<span>.</span></h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+                <li>C#</li>
+                <li>SQL</li>
+                <li>Kotlin</li>
+                <li>Git et GitHub</li>
+            </ul>
+        </section>
+
+        <section id="projets">
+            <h2>Mes projets<span>.</span></h2>
+            <div class="filtres">
+                <button type="button" aria-pressed="true">Tous</button>
+                <button type="button" aria-pressed="false">Android</button>
+                <button type="button" aria-pressed="false">Base de données</button>
+            </div>
+            <div id="cartes" aria-live="polite"></div>
+        </section>
+
+        <section id="contact">
+            <div>
+                <h2>Contact<span>.</span></h2>
+                <p><a href="mailto:ramzydjaballi85@gmail.com">ramzydjaballi85@gmail.com</a></p>
+                <p><a href="https://github.com/Ramoro94" target="_blank">GitHub · Ramoro94 ↗</a></p>
+            </div>
+            <form novalidate>
+                <p>Tous les champs sont obligatoires. Pour m’écrire, utilise mon adresse courriel. Ce formulaire vérifie seulement les champs.</p>
+                <label for="nom">Nom</label>
+                <input id="nom" type="text" autocomplete="name" required>
+                <label for="courriel">Courriel</label>
+                <input id="courriel" type="email" autocomplete="email" required>
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" required></textarea>
+                <button class="bouton" type="submit">Envoyer</button>
+                <p id="retour" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>© 2026 Ramzy Djaballi — Tous droits réservés.</footer>
+    <a href="#accueil" class="retour-haut" aria-label="Retour à l'accueil">↑</a>
+</body>
+</html>
